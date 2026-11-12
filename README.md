@@ -104,3 +104,4 @@ See its README for current capabilities and runtime limitations.
 Copyright © 2026 Benjamin O'Reilly. All Rights Reserved.
 
 This software, source code, architecture, and accompanying documentation are the proprietary and confidential intellectual property of Benjamin O'Reilly. No part of this repository may be copied, forked, modified, distributed, sublicensed, or used for any commercial or non-commercial purpose without the express prior written permission of the copyright owner.
+This software, source code, architecture, and accompanying documentation are the proprietary and confidential intellectual property of Benjamin O'Reilly. No part of this repository may be copied, forked, modified, distributed,sublicensed, or used for any commercial or non-commercial purpose without the express prior written permission of the copyright owner.
