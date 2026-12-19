@@ -5,7 +5,7 @@
 **Hardware telemetry → MQTT → live HUD. One command, no hardware required.**
 
 [![CI](https://github.com/flicky-official/realtime-telemetry-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/flicky-official/realtime-telemetry-platform/actions/workflows/ci.yml)
-![License](https://img.shields.io/badge/license-MIT-00ff9c?style=flat-square&labelColor=0a0a0a)
+![license](https://img.shields.io/badge/license-MIT-00F59B)
 ![MQTT](https://img.shields.io/badge/MQTT-Mosquitto-00ff9c?style=flat-square&labelColor=0a0a0a)
 ![Docker](https://img.shields.io/badge/run%20with-docker%20compose-00ff9c?style=flat-square&labelColor=0a0a0a)
 
@@ -96,3 +96,6 @@ ASP.NET Core API, PostgreSQL persistence schema, and an MQTT 5 subscriber.
 
 It is under development and remains separate from the vehicle HUD demo.
 See its README for current capabilities and runtime limitations.
+
+## License
+MIT. See [LICENSE](LICENSE).
