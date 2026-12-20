@@ -61,5 +61,4 @@ This project's Compose stack is separate; their brokers, authentication,
 and message contracts have not yet been unified.
 
 ## CI status
-
-This project has no automated build. Its CI workflow was removed, so build and run it locally with the steps above.
+This project has no automated build in CI. Build and run it locally; see the setup notes above and the runtime limitations in this README.
