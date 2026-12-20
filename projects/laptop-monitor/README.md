@@ -59,3 +59,7 @@ the MQTT password file before it can run.
 The repository-root Compose stack is the existing vehicle HUD demo.
 This project's Compose stack is separate; their brokers, authentication,
 and message contracts have not yet been unified.
+
+## CI status
+
+This project has no automated build. Its CI workflow was removed, so build and run it locally with the steps above.
