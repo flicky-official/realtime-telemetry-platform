@@ -5,9 +5,9 @@
 **Hardware telemetry → MQTT → live HUD. One command, no hardware required.**
 
 [![CI](https://github.com/flicky-official/realtime-telemetry-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/flicky-official/realtime-telemetry-platform/actions/workflows/ci.yml)
-![license](https://img.shields.io/badge/license-MIT-00F59B)
-![MQTT](https://img.shields.io/badge/MQTT-Mosquitto-00ff9c?style=flat-square&labelColor=0a0a0a)
-![Docker](https://img.shields.io/badge/run%20with-docker%20compose-00ff9c?style=flat-square&labelColor=0a0a0a)
+![license](https://img.shields.io/badge/license-MIT-6fe3f5?style=flat-square&labelColor=101318)
+![MQTT](https://img.shields.io/badge/MQTT-Mosquitto-6fe3f5?style=flat-square&labelColor=101318)
+![Docker](https://img.shields.io/badge/run%20with-docker%20compose-6fe3f5?style=flat-square&labelColor=101318)
 
 <img src="docs/demo.gif" width="720" alt="HUD running live, losing signal when the producer stops, then recovering">
 
